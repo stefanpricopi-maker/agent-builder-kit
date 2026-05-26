@@ -1,2 +1,7 @@
-# Proiect cu repository Git propriu — vezi projects/second-brain-archivist/README.md
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Aplicații cu repository Git propriu — CI și release în repo-ul fiecăruia
 projects/second-brain-archivist/
+projects/audi-vcds-master/
