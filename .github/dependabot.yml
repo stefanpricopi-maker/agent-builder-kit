@@ -9,3 +9,8 @@ updates:
     directory: "/projects/audi-vcds-master"
     schedule:
       interval: "weekly"
+
+  - package-ecosystem: "pip"
+    directory: "/projects/second-brain-archivist"
+    schedule:
+      interval: "weekly"
