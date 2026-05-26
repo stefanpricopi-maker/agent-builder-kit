@@ -6,6 +6,24 @@ The kit contains three reference documents and seven fillable templates covering
 
 ---
 
+## Reference applications (separate Git repositories)
+
+These folders may sit under `projects/` on your machine, but they are **not** tracked in this kit repository. Each app has its own remote, CI, and release cycle.
+
+| Project | Local path | GitHub |
+|---|---|---|
+| Second Brain Archivist | `projects/second-brain-archivist/` | [second-brain-archivist](https://github.com/stefanpricopi-maker/second-brain-archivist) |
+| Audi VCDS Master | `projects/audi-vcds-master/` | [audi-vcds-master](https://github.com/stefanpricopi-maker/audi-vcds-master) |
+
+### Daily workflow
+
+1. **Kit work** (docs, templates, standards): edit and commit at the `agent-builder` repository root.
+2. **Application work**: `cd` into the project folder, then commit and `git push` to that project's `origin`.
+
+Do not duplicate application source in this monorepo; both paths are listed in `.gitignore`. CI for each app runs in its own GitHub repository (not from this kit repo).
+
+---
+
 ## What's in the folder
 
 | File | What it is | When you need it |
